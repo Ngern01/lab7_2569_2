@@ -24,4 +24,4 @@ int main(){
     cout << "#Even numbers = "<<countEven<<endl;
     cout << "#Odd numbers = "<<countOdd<<endl;
     return 0;
-}
+}//rename
