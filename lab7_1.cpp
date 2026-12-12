@@ -37,4 +37,4 @@ int main(){
     cout << "Bad password.";
 
   return 0;
-}
+}//rename
